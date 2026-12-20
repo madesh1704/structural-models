@@ -1,6 +1,14 @@
 # 🏢 RCC Frame Building Model
 
-> 🚧 In progress — model files, drawings, and screenshots will be added here.
+<div align="center">
+
+<img src="images/rcc-frame-building-3d.jpg" width="100%" alt="RCC frame building — 3D structural model" />
+
+*Isometric 3D view of the RCC frame building model — columns on isolated footings, beams, slabs, and walls with window and door openings.*
+
+</div>
+
+> 🚧 In progress — model files and drawings will be added here.
 
 ## Project Overview
 
@@ -41,4 +49,5 @@ Analysis model, results, design calculations, and reinforcement details will be 
 
 ## Files
 
-Model files, drawings, and output screenshots will be uploaded to this folder.
+- [`images/rcc-frame-building-3d.jpg`](images/rcc-frame-building-3d.jpg) — isometric 3D model view
+- Model files and drawings will be uploaded to this folder.

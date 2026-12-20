@@ -21,8 +21,16 @@ This repository will collect my structural models, analysis files, drawings, cal
 
 | Project | Description | Tools | Status |
 |---|---|---|---|
-| [RCC Frame Building](models/rcc-frame-building/) | Reinforced concrete frame building model — layout, members, loads, analysis and design notes | ETABS / SAP2000 / AutoCAD | 🚧 In progress |
+| [RCC Frame Building](models/rcc-frame-building/) | Reinforced concrete frame building model — 3D model view added; layout, members, loads, analysis and design notes to follow | ETABS / SAP2000 / AutoCAD | 🚧 In progress |
 | More models coming soon | Beam, column, slab, footing and full-building models | Revit / Robot / MIDAS Gen | 📚 Planned |
+
+<div align="center">
+
+<a href="models/rcc-frame-building/"><img src="models/rcc-frame-building/images/rcc-frame-building-3d.jpg" width="85%" alt="RCC frame building — 3D structural model" /></a>
+
+*RCC Frame Building — isometric 3D model view. Click to open the project.*
+
+</div>
 
 ## 🛠️ Tools I Use
 
