@@ -1,0 +1,12 @@
+# CAD / modelling temporary files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
